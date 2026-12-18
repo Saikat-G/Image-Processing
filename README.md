@@ -179,7 +179,7 @@ The reported accuracy is based on the EMNIST Balanced test dataset. Performance 
 
 ## 14. Author
 
-**Soumajit Sadhukhan**
+**Saikat Ghosh**
 
 BCA (Honours)  
 Brainware University
